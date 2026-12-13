@@ -14,7 +14,7 @@ Coursework and homework, one folder per module.
 
 
 # Starting a .venv
-
 python3 -m venv .venv
 
-
+# Loading the .venv
+source .venv/bin/activate
