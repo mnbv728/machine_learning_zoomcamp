@@ -4,26 +4,23 @@ Coursework and homework, one folder per module.
 
 ## Setup
 
-1. Create and activate a virtual environment:
+Dependencies are declared in `pyproject.toml` and pinned in `uv.lock`.
+One command creates `.venv` (Python 3.15) and installs everything:
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
+uv sync
 ```
 
-2. Install JupyterLab and any required packages:
+Then launch JupyterLab from the project root:
 
 ```bash
-pip install jupyterlab
+uv run jupyter lab
 ```
 
-3. Launch JupyterLab from the project root:
+`uv run` re-syncs automatically, so the environment always matches `pyproject.toml`.
+If you prefer an activated shell: `source .venv/bin/activate` (and `deactivate` when done).
 
-```bash
-jupyter lab
-```
-
-> To deactivate the virtual environment when you're done, run `deactivate`.
+To add a new package: `uv add scikit-learn` (updates `pyproject.toml`, `uv.lock` and `.venv`).
 
 ## Modules
 
@@ -36,10 +33,3 @@ jupyter lab
 | 5 | [module5](module5/) |
 | 6 | [module6](module6/) |
 | 7 | [module7](module7/) |
-
-
-# Starting a .venv
-python3 -m venv .venv
-
-# Loading the .venv
-source .venv/bin/activate
