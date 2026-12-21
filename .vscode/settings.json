@@ -1,0 +1,25 @@
+{
+  // Don't watch or index heavy folders
+  "files.watcherExclude": {
+    "**/.venv/**": true,
+    "**/.git/objects/**": true,
+    "**/__pycache__/**": true,
+    "**/.ipynb_checkpoints/**": true,
+    "**/*.csv": true
+  },
+  "search.exclude": {
+    "**/.venv": true,
+    "**/.ipynb_checkpoints": true,
+    "**/*.csv": true
+  },
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.ipynb_checkpoints": true
+  },
+
+  // Lighter Pylance
+  "python.analysis.indexing": false,
+  "python.analysis.diagnosticMode": "openFilesOnly",
+  "python.analysis.typeCheckingMode": "off",
+  "python.analysis.exclude": ["**/.venv", "**/.ipynb_checkpoints"]
+}
