@@ -1,0 +1,216 @@
+{
+  "files.autoSave": "onFocusChange",
+  "workbench.iconTheme": "vira-icons-anthracite",
+  "viraTheme.accent": "",
+  "workbench.colorCustomizations": {
+    "[Vira*]": {
+      "statusBar.debuggingBackground": {
+        "alpha": 0.2
+      },
+      "statusBar.debuggingForeground": {
+        "alpha": 1
+      },
+      "toolbar.activeBackground": {
+        "alpha": 0.15
+      },
+      "button.background": {
+        "alpha": 1
+      },
+      "button.hoverBackground": {
+        "alpha": 0.8
+      },
+      "extensionButton.separator": {
+        "alpha": 0.2
+      },
+      "extensionButton.background": {
+        "alpha": 0.08
+      },
+      "extensionButton.border": {
+        "alpha": 0.08
+      },
+      "extensionButton.foreground": {
+        "alpha": 1
+      },
+      "extensionButton.hoverBackground": {
+        "alpha": 0.2
+      },
+      "extensionButton.prominentForeground": {
+        "alpha": 1
+      },
+      "extensionButton.prominentBackground": {
+        "alpha": 0.08
+      },
+      "extensionButton.prominentHoverBackground": {
+        "alpha": 0.2
+      },
+      "activityBarBadge.background": {
+        "alpha": 1
+      },
+      "activityBar.activeBorder": {
+        "alpha": 1
+      },
+      "activityBarTop.activeBorder": {
+        "alpha": 1
+      },
+      "list.inactiveSelectionIconForeground": {
+        "alpha": 1
+      },
+      "list.activeSelectionForeground": {
+        "alpha": 1
+      },
+      "list.inactiveSelectionForeground": {
+        "alpha": 1
+      },
+      "list.highlightForeground": {
+        "alpha": 1
+      },
+      "sash.hoverBorder": {
+        "alpha": 0.5
+      },
+      "list.activeSelectionIconForeground": {
+        "alpha": 1
+      },
+      "scrollbarSlider.activeBackground": {
+        "alpha": 0.5
+      },
+      "editorSuggestWidget.highlightForeground": {
+        "alpha": 1
+      },
+      "textLink.foreground": {
+        "alpha": 1
+      },
+      "progressBar.background": {
+        "alpha": 1
+      },
+      "pickerGroup.foreground": {
+        "alpha": 1
+      },
+      "tab.activeBorder": {
+        "alpha": 1
+      },
+      "tab.activeBorderTop": {
+        "alpha": 0
+      },
+      "tab.unfocusedActiveBorder": {
+        "alpha": 1
+      },
+      "tab.unfocusedActiveBorderTop": {
+        "alpha": 0
+      },
+      "tab.activeModifiedBorder": {
+        "alpha": 0
+      },
+      "notificationLink.foreground": {
+        "alpha": 1
+      },
+      "editorWidget.resizeBorder": {
+        "alpha": 1
+      },
+      "editorWidget.border": {
+        "alpha": 1
+      },
+      "settings.modifiedItemIndicator": {
+        "alpha": 1
+      },
+      "panelTitle.activeBorder": {
+        "alpha": 1
+      },
+      "breadcrumb.activeSelectionForeground": {
+        "alpha": 1
+      },
+      "menu.selectionForeground": {
+        "alpha": 1
+      },
+      "menubar.selectionForeground": {
+        "alpha": 1
+      },
+      "editor.findMatchBorder": {
+        "alpha": 1
+      },
+      "selection.background": {
+        "alpha": 0.25
+      },
+      "statusBarItem.remoteBackground": {
+        "alpha": 0.08
+      },
+      "statusBarItem.remoteHoverBackground": {
+        "alpha": 1
+      },
+      "statusBarItem.remoteForeground": {
+        "alpha": 1
+      },
+      "notebook.focusedCellBorder": {
+        "alpha": 1
+      },
+      "notebook.selectedCellBorder": {
+        "alpha": 1
+      },
+      "notebook.inactiveFocusedCellBorder": {
+        "alpha": 0.5
+      },
+      "notebook.inactiveSelectedCellBorder": {
+        "alpha": 0.5
+      },
+      "chat.slashCommandForeground": {
+        "alpha": 1
+      },
+      "chat.avatarForeground": {
+        "alpha": 1
+      }
+    }
+  },
+// Controls the font family.
+"editor.fontFamily": "Consolas",
+
+// Controls the font size.
+"editor.fontSize": 13,
+"terminal.integrated.fontFamily": "monospace",
+"viraTheme.syncProductIcons": false,
+"explorer.confirmDelete": false,
+"terminal.integrated.fontSize": 13,
+"explorer.confirmDragAndDrop": false,
+"github.copilot.enable": {
+  "*": false,
+  "plaintext": false,
+  "markdown": false,
+  "scminput": false
+},
+
+  // RAM reduction
+  "extensions.ignoreRecommendations": true,
+  "search.followSymlinks": false,
+  "git.decorationsProvider": false,
+  "git.blame.editorDecoration.enabled": false,
+  "workbench.editor.limit.enabled": true,
+  "workbench.editor.limit.value": 5,
+  "files.watcherExclude": {
+    "**/.git/objects/**": true,
+    "**/.git/subtree-cache/**": true,
+    "**/node_modules/**": true,
+    "**/dist/**": true,
+    "**/build/**": true,
+    "**/.terraform/**": true
+  },
+
+  // Battery / CPU reduction
+  "editor.cursorBlinking": "solid",
+  "editor.renderWhitespace": "none",
+  "workbench.list.smoothScrolling": false,
+  "editor.smoothScrolling": false,
+  "telemetry.telemetryLevel": "off",
+  "update.mode": "manual",
+  "extensions.autoUpdate": "off",
+  "window.density.layout": "compact",
+  "window.commandCenter": false,
+  "workbench.layoutControl.enabled": false,
+  "workbench.activityBar.location": "hidden",
+  "workbench.statusBar.visible": false,
+  "workbench.startupEditor": "none",
+  "workbench.sideBar.location": "right",
+  "terminal.integrated.tabs.location": "left",
+  "editor.minimap.renderCharacters": false,
+  "editor.minimap.enabled": false,
+  "workbench.colorTheme": "Dark+"
+
+}
+
